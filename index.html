@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA — Web Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+    <div class="logo">NEXORA</div>
+
+    <button class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav id="navigation">
+        <a href="#about">О нас</a>
+        <a href="#services">Услуги</a>
+        <a href="#portfolio">Портфолио</a>
+        <a href="#contacts">Контакты</a>
+    </nav>
+</header>
+
+    <h1>NEXORA</h1>
+    <p>Создаём сайты нового поколения</p>
+    <a href="#contacts" class="main-button">Заказать сайт</a>
+<section id="about">
+    <h2>О компании NEXORA</h2>
+    <p>Мы создаём современные сайты для бизнеса и частных проектов.</p>
+</section>
+<section id="services">
+    <h2>Наши услуги</h2>
+
+    <div class="services-container">
+        <div class="service">
+            <h3>Сайты для бизнеса</h3>
+            <p>Современные сайты для компаний и предпринимателей.</p>
+        </div>
+
+        <div class="service">
+            <h3>Лендинги</h3>
+            <p>Одностраничные сайты для продажи товаров и услуг.</p>
+        </div>
+
+        <div class="service">
+            <h3>Дизайн</h3>
+            <p>Красивый и удобный дизайн для вашего проекта.</p>
+        </div>
+    </div>
+
+
+
+
+<section id="portfolio">
+    <h2>Наши работы</h2>
+    <p>Реализованные проекты NEXORA</p>
+
+    <div class="portfolio-container">
+
+        <!-- ТРЕАЛС -->
+        <div class="portfolio-card">
+
+            <img src="./treals.webp"
+                 alt="Сайт ТРЕАЛС"
+                 class="portfolio-image">
+
+            <span class="project-number">PROJECT 01</span>
+            <h3>ТРЕАЛС</h3>
+
+            <p>
+                Современный сайт мебельного производства
+                с каталогом работ и галереей проектов.
+            </p>
+
+            <span>Корпоративный сайт</span>
+
+            <a href="https://nexora-site.github.io/treals/"
+               class="main-button"
+               target="_blank">
+                Посмотреть проект →
+            </a>
+
+        </div>
+
+        <!-- NEXORA TECH -->
+<div class="portfolio-card">
+
+     <img src="./store-preview.webp"
+         alt="Интернет-магазин NEXORA TECH"
+         class="portfolio-image">
+    <span class="project-number">PROJECT 02</span>
+
+    <h3>NEXORA TECH</h3>
+
+    <p>
+        Современный интернет-магазин электроники
+        с каталогом товаров, поиском и корзиной.
+    </p>
+
+    <span>Интернет-магазин</span>
+
+    <a href="./store/index.html"
+       class="main-button">
+        Посмотреть проект →
+    </a>
+
+</div>
+
+        
+
+<!-- NEXORA LANDING -->
+<div class="portfolio-card">
+
+    <span class="project-number">PROJECT 03</span>
+
+    <h3>NEXORA LANDING</h3>
+
+    <p>
+        Современный сайт веб-студии NEXORA
+        с анимациями, эффектами и адаптивным дизайном.
+    </p>
+
+    <span>Веб-сайт</span>
+
+    <a href="./landing/index.html"
+       class="main-button"
+       target="_blank">
+        Посмотреть проект →
+    </a>
+
+</div>
+
+
+
+
+<section id="contacts">
+    <h2>Связаться с нами</h2>
+    <p>Есть идея для сайта? Давайте обсудим ваш проект!</p>
+
+    <a href="https://t.me/meforez" class="main-button">
+        Написать в Telegram
+    </a>
+</section>
+
+
+
+<footer>
+    <div class="footer-logo">NEXORA</div>
+    <p>Создаём сайты нового поколения</p>
+    <span>© 2026 NEXORA. Все права защищены.</span>
+</footer>
+<script>
+// Мобильное меню NEXORA
+const menuToggle = document.getElementById('menuToggle');
+const mobileNavigation = document.getElementById('navigation');
+
+if (menuToggle && mobileNavigation) {
+
+    menuToggle.addEventListener('click', () => {
+        mobileNavigation.classList.toggle('active');
+        menuToggle.classList.toggle('active');
+    });
+
+    mobileNavigation.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            mobileNavigation.classList.remove('active');
+            menuToggle.classList.remove('active');
+        });
+    });
+}
+</script>
+<body>
+</html>

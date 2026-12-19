@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA TECH — Техника нового поколения</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="#home" class="logo">NEXORA<span>TECH</span></a>
+
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#advantages">Преимущества</a>
+    </nav>
+
+    <button class="cart-button" onclick="showCart()">
+        <span>Корзина</span>
+        <span id="cart-count">0</span>
+    </button>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="hero-label">НОВОЕ ПОКОЛЕНИЕ ТЕХНОЛОГИЙ</span>
+
+        <h1>
+            Технологии,<br>
+            которые вдохновляют<span>.</span>
+        </h1>
+
+        <p>
+            Откройте для себя коллекцию современной электроники.
+            Стиль, производительность и инновации в одном месте.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#catalog" class="main-button">Перейти в каталог →</a>
+            <a href="#advantages" class="secondary-button">О магазине</a>
+        </div>
+
+        <div class="hero-stats">
+            <div>
+                <strong>100%</strong>
+                <span>Стиль</span>
+            </div>
+            <div>
+                <strong>24/7</strong>
+                <span>Онлайн</span>
+            </div>
+            <div>
+                <strong>NEW</strong>
+                <span>Технологии</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="visual-glow"></div>
+        <div class="hero-device">⌁</div>
+        <div class="floating-card">
+            <span>COLLECTION 2026</span>
+            <strong>TECH FUTURE</strong>
+        </div>
+    </div>
+</section>
+
+<section class="catalog" id="catalog">
+
+     <div class="section-heading reveal">
+        <div>
+            <span class="section-label">НАША КОЛЛЕКЦИЯ</span>
+            <h2>Популярные товары</h2>
+            <p>Технологии, созданные для вашего комфорта.</p>
+        </div>
+        <span class="catalog-count">01 / COLLECTION</span>
+    </div>
+<div class="search-box">
+    <span>⌕</span>
+    <input
+        type="text"
+        id="product-search"
+        placeholder="Поиск товаров..."
+        oninput="searchProducts()"
+    >
+</div>
+   <div class="category-list">
+    <button class="category active" onclick="filterCategory('all', this)">Все товары</button>
+    <button class="category" onclick="filterCategory('audio', this)">Аудио</button>
+    <button class="category" onclick="filterCategory('phone', this)">Смартфоны</button>
+    <button class="category" onclick="filterCategory('watch', this)">Умные часы</button>
+</div>
+
+    
+<div class="products">
+
+    <!-- AIRPODS -->
+    <article class="product reveal">
+        <div class="product-visual headphones">
+            <a href="products/airpods.html">
+                <span class="product-tag">POPULAR</span>
+                <img src="images/airpods-pro.png"
+                     alt="AirPods Pro"
+                     class="product-image">
+            </a>
+        </div>
+
+        <div class="product-info">
+            <span class="product-category">AUDIO</span>
+            <h3><a href="products/airpods.html">AirPods Pro</a></h3>
+            <p>Беспроводные наушники</p>
+            <div class="product-bottom">
+                <strong>19 990 ₽</strong>
+                <button onclick="addToCart('AirPods Pro', 19990)">+</button>
+            </div>
+        </div>
+    </article>
+
+    <!-- APPLE WATCH -->
+    <article class="product reveal">
+       <div class="product-visual watch">
+    <a href="products/watch.html">
+        <span class="product-tag">NEW</span>
+        <img src="images/apple-watch.png" alt="Apple Watch" class="product-image">
+    </a>
+</div>
+
+        <div class="product-info">
+            <span class="product-category">SMART WATCH</span>
+            <h3><a href="products/watch.html">Apple Watch</a></h3>
+            <p>Умные часы нового поколения</p>
+            <div class="product-bottom">
+                <strong>29 990 ₽</strong>
+                <button onclick="addToCart('Apple Watch', 29990)">+</button>
+            </div>
+        </div>
+    </article>
+
+    <!-- IPHONE -->
+    <article class="product reveal">
+        <div class="product-visual phone">
+    <a href="products/iphone.html">
+        <span class="product-tag">BESTSELLER</span>
+        <img src="images/iphone.png" alt="iPhone" class="product-image">
+    </a>
+</div>
+
+        <div class="product-info">
+            <span class="product-category">SMARTPHONE</span>
+            <h3><a href="products/iphone.html">iPhone</a></h3>
+            <p>Современный смартфон</p>
+            <div class="product-bottom">
+                <strong>89 990 ₽</strong>
+                <button onclick="addToCart('iPhone', 89990)">+</button>
+            </div>
+        </div>
+    </article>
+
+</div>
+</section>
+
+
+<section class="advantages" id="advantages">
+    <div class="reveal">
+    <span class="section-label">ПОЧЕМУ МЫ</span>
+    <h2>Покупки нового уровня</h2>
+
+    <div class="advantage-grid reveal">
+        <div class="advantage">
+            <span>✦</span>
+            <h3>Современный выбор</h3>
+            <p>Актуальная электроника и новые технологии.</p>
+        </div>
+
+        <div class="advantage">
+            <span>◇</span>
+            <h3>Удобство</h3>
+            <p>Простой и понятный процесс выбора товаров.</p>
+        </div>
+
+        <div class="advantage">
+            <span>↗</span>
+            <h3>Новый подход</h3>
+            <p>Современный формат онлайн-покупок.</p>
+        </div>
+    </div>
+    </div>
+</section>
+
+<section class="newsletter reveal">
+    <span class="section-label">NEXORA TECH</span>
+    <h2>Будь на шаг впереди.</h2>
+    <p>Открой для себя мир современных технологий.</p>
+    <a href="#catalog" class="main-button">Выбрать товар →</a>
+</section>
+
+</main>
+
+<footer>
+    <a href="#home" class="logo">NEXORA<span>TECH</span></a>
+    <p>© 2026 NEXORA TECH. DEMO PROJECT.</p>
+</footer>
+<div class="cart-modal" id="cart-modal">
+    <div class="cart-content">
+        <button class="cart-close" onclick="closeCart()">×</button>
+
+        <span class="section-label">NEXORA TECH</span>
+        <h2>Ваша корзина</h2>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-total">
+            <span>Итого:</span>
+            <strong id="cart-total">0 ₽</strong>
+        </div>
+
+        <button class="main-button" onclick="checkout()">
+            Оформить заказ
+        </button>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

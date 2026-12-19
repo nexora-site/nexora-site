@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Apple Watch — NEXORA TECH</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+
+        .product-page {
+            width: calc(100% - 40px);
+            max-width: 1100px;
+            margin: 55px auto;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+            gap: 35px;
+            align-items: center;
+        }
+
+        .product-gallery {
+            width: 100%;
+            min-width: 0;
+            min-height: 430px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .product-gallery img {
+            display: block;
+            width: 115%;
+            max-width: none;
+            max-height: 450px;
+            object-fit: contain;
+            transition: transform 0.4s;
+        }
+
+        .product-gallery:hover img {
+            transform: scale(1.05);
+        }
+
+        .product-details {
+            width: 100%;
+            min-width: 0;
+        }
+
+        .product-details h1 {
+            font-size: 46px;
+            margin: 15px 0;
+        }
+
+        .product-details p {
+            color: #91a1bb;
+            line-height: 1.7;
+        }
+
+        .product-price {
+            display: block;
+            font-size: 34px;
+            margin: 22px 0;
+        }
+
+        .specs-title {
+            font-size: 17px;
+            margin-bottom: 15px;
+        }
+
+        .product-specs {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+
+        .spec-item {
+            min-width: 0;
+            padding: 14px;
+            background: #101b30;
+            border: 1px solid #203452;
+            border-radius: 13px;
+            color: #c5d3e8;
+            font-size: 13px;
+            overflow-wrap: anywhere;
+        }
+
+        .spec-item span {
+            display: block;
+            color: #438cff;
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .buy-button {
+            display: block;
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 12px;
+            background: #438cff;
+            color: white;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .buy-button:hover {
+            background: #2675f5;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px #438cff44;
+        }
+
+        @media (max-width: 700px) {
+            .product-page {
+                width: calc(100% - 28px);
+                margin: 25px auto;
+                padding: 0;
+                grid-template-columns: minmax(0, 1fr);
+                gap: 20px;
+            }
+
+            .product-gallery {
+                min-height: 280px;
+            }
+
+            .product-gallery img {
+                width: 125%;
+                max-height: 310px;
+            }
+
+            .product-details h1 {
+                font-size: 34px;
+            }
+
+            .product-price {
+                font-size: 29px;
+            }
+
+            .product-specs {
+                gap: 9px;
+            }
+
+            .spec-item {
+                padding: 12px;
+                font-size: 12px;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .product-specs {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="header">
+    <a href="../index.html" class="logo">NEXORA<span>TECH</span></a>
+    <a href="../index.html#catalog" class="secondary-button">← В каталог</a>
+</header>
+
+<main class="product-page">
+
+    <div class="product-gallery">
+        <img src="../images/apple-watch.png" alt="Apple Watch">
+    </div>
+
+    <div class="product-details">
+
+        <span class="section-label">SMART WATCH COLLECTION</span>
+
+        <h1>Apple Watch</h1>
+
+        <p>
+            Современные умные часы для повседневных задач,
+            удобного взаимодействия со смартфоном
+            и отслеживания активности.
+        </p>
+
+        <strong class="product-price">29 990 ₽</strong>
+
+        <h3 class="specs-title">Особенности устройства</h3>
+
+        <div class="product-specs">
+
+            <div class="spec-item">
+                <span>◈</span>
+                Яркий дисплей
+            </div>
+
+            <div class="spec-item">
+                <span>⌁</span>
+                Уведомления со смартфона
+            </div>
+
+            <div class="spec-item">
+                <span>◉</span>
+                Отслеживание активности
+            </div>
+
+            <div class="spec-item">
+                <span>✦</span>
+                Современный дизайн
+            </div>
+
+        </div>
+
+        <button class="buy-button"
+            onclick="alert('Товар можно добавить в корзину на главной странице магазина.')">
+            Добавить в корзину →
+        </button>
+
+    </div>
+
+</main>
+
+</body>
+</html>

@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AirPods Pro — NEXORA TECH</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+
+        .product-page {
+            width: calc(100% - 40px);
+            max-width: 1100px;
+            margin: 55px auto;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+            gap: 35px;
+            align-items: center;
+        }
+
+        .product-gallery {
+    width: 100%;
+    min-width: 0;
+    min-height: 430px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    overflow: hidden;
+}
+
+        .product-gallery img {
+    display: block;
+    width: 115%;
+    max-width: none;
+    max-height: 540px;
+    object-fit: contain;
+    transition: transform 0.4s;
+}
+
+        .product-gallery:hover img {
+            transform: scale(1.04);
+        }
+
+        .product-details {
+            min-width: 0;
+            width: 100%;
+        }
+
+        .product-details h1 {
+            font-size: 46px;
+            margin: 15px 0;
+            overflow-wrap: anywhere;
+        }
+
+        .product-details p {
+            color: #91a1bb;
+            line-height: 1.7;
+        }
+
+        .product-price {
+            display: block;
+            font-size: 34px;
+            margin: 22px 0;
+        }
+
+        .specs-title {
+            font-size: 17px;
+            margin-bottom: 15px;
+        }
+
+        .product-specs {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+
+        .spec-item {
+            min-width: 0;
+            padding: 14px;
+            background: #101b30;
+            border: 1px solid #203452;
+            border-radius: 13px;
+            color: #c5d3e8;
+            font-size: 13px;
+            overflow-wrap: anywhere;
+        }
+
+        .spec-item span {
+            display: block;
+            color: #438cff;
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .buy-button {
+            display: block;
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 12px;
+            background: #438cff;
+            color: white;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .buy-button:hover {
+            background: #2675f5;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px #438cff44;
+        }
+
+        .product-note {
+            margin-top: 15px;
+            font-size: 12px;
+            color: #647894;
+            text-align: center;
+        }
+
+        /* Планшеты и телефоны */
+        @media (max-width: 700px) {
+
+            .product-page {
+                width: calc(100% - 28px);
+                max-width: 100%;
+                margin: 25px auto;
+                padding: 0;
+                grid-template-columns: minmax(0, 1fr);
+                gap: 22px;
+            }
+
+            .product-gallery {
+                width: 100%;
+                min-height: 260px;
+                padding: 30px;
+                border-radius: 20px;
+            }
+
+            .product-gallery img {
+    width: 125%;
+    max-height: 410px;
+}
+
+            .product-details {
+                width: 100%;
+                min-width: 0;
+            }
+
+            .product-details h1 {
+                font-size: 34px;
+                margin: 12px 0;
+            }
+
+            .product-details p {
+                font-size: 14px;
+            }
+
+            .product-price {
+                font-size: 29px;
+                margin: 18px 0;
+            }
+
+            .product-specs {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 9px;
+            }
+
+            .spec-item {
+                padding: 12px;
+                font-size: 12px;
+            }
+
+            .buy-button {
+                padding: 15px;
+            }
+        }
+
+        /* Очень узкие экраны */
+        @media (max-width: 380px) {
+            .product-specs {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .product-details h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="../index.html" class="logo">
+            NEXORA<span>TECH</span>
+        </a>
+
+        <a href="../index.html#catalog" class="secondary-button">
+            ← В каталог
+        </a>
+    </header>
+
+    <main class="product-page">
+
+        <div class="product-gallery">
+            <img
+                src="../images/airpods-pro.png"
+                alt="AirPods Pro"
+            >
+        </div>
+
+        <div class="product-details">
+
+            <span class="section-label">
+                AUDIO COLLECTION
+            </span>
+
+            <h1>AirPods Pro</h1>
+
+            <p>
+                Беспроводные наушники для комфортного
+                прослушивания музыки, общения и
+                повседневного использования.
+            </p>
+
+            <strong class="product-price">
+                19 990 ₽
+            </strong>
+
+            <h3 class="specs-title">
+                Особенности устройства
+            </h3>
+
+            <div class="product-specs">
+
+                <div class="spec-item">
+                    <span>◈</span>
+                    Шумоподавление
+                </div>
+
+                <div class="spec-item">
+                    <span>⌁</span>
+                    Беспроводное подключение
+                </div>
+
+                <div class="spec-item">
+                    <span>◉</span>
+                    Зарядный кейс
+                </div>
+
+                <div class="spec-item">
+                    <span>✦</span>
+                    Комфортная посадка
+                </div>
+
+            </div>
+
+            <button
+    class="buy-button"
+    onclick="addToCart('AirPods Pro', 19990)"
+>
+    Добавить в корзину →
+</button>
+
+            <p class="product-note">
+                Демонстрационный интернет-магазин NEXORA TECH
+            </p>
+
+        </div>
+
+    </main>
+<script src="../script.js"></script>
+</body>
+</html>

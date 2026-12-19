@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone — NEXORA TECH</title>
+    <link rel="stylesheet" href="../style.css">
+
+    <style>
+        .product-page {
+            max-width: 1100px;
+            width: calc(100% - 40px);
+            margin: 80px auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+            gap: 35px;
+            align-items: center;
+        }
+
+        .product-gallery {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: transparent;
+            border: none;
+            padding: 0;
+        }
+
+        .product-gallery img {
+            width: 115%;
+            max-height: 480px;
+            object-fit: contain;
+            display: block;
+        }
+
+        .product-details {
+            min-width: 0;
+        }
+
+        .product-details h1 {
+            font-size: 42px;
+            margin: 15px 0;
+        }
+
+        .product-details p {
+            color: #91a1bb;
+            line-height: 1.8;
+        }
+
+        .product-price {
+            display: block;
+            font-size: 30px;
+            margin: 25px 0;
+        }
+
+        .product-specs {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin: 25px 0;
+        }
+
+        .spec-item {
+            background: #101b30;
+            border: 1px solid #203452;
+            border-radius: 13px;
+            padding: 14px;
+            color: #b7c5dc;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .spec-item span {
+            color: #438cff;
+            margin-right: 5px;
+        }
+
+        @media (max-width: 700px) {
+            .product-page {
+                width: calc(100% - 30px);
+                grid-template-columns: 1fr;
+                gap: 15px;
+                margin: 30px auto;
+                padding: 10px;
+            }
+
+            .product-gallery img {
+                width: 125%;
+                max-height: 310px;
+            }
+
+            .product-details h1 {
+                font-size: 32px;
+            }
+
+            .product-price {
+                margin: 18px 0;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .product-specs {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="header">
+    <a href="../index.html" class="logo">NEXORA<span>TECH</span></a>
+    <a href="../index.html#catalog" class="secondary-button">← В каталог</a>
+</header>
+
+<main class="product-page">
+
+    <div class="product-gallery">
+        <img src="../images/iphone.png" alt="iPhone">
+    </div>
+
+    <div class="product-details">
+        <span class="section-label">SMARTPHONE COLLECTION</span>
+
+        <h1>iPhone</h1>
+
+        <p>
+            Современный смартфон с производительным процессором,
+            качественной камерой и стильным дизайном.
+        </p>
+
+        <strong class="product-price">89 990 ₽</strong>
+
+        <div class="product-specs">
+            <div class="spec-item">
+                <span>✦</span> Высококачественный дисплей
+            </div>
+
+            <div class="spec-item">
+                <span>✦</span> Современная камера
+            </div>
+
+            <div class="spec-item">
+                <span>✦</span> Высокая производительность
+            </div>
+
+            <div class="spec-item">
+                <span>✦</span> Премиальный дизайн
+            </div>
+        </div>
+
+        <button class="main-button"
+    onclick="addToCart('iPhone', 89990)">
+    Добавить в корзину
+</button>
+<script src="../script.js"></script>
+    </div>
+
+</main>
+
+</body>
+</html>
